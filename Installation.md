@@ -1,11 +1,24 @@
-## First time installation
-1.	Create a folder to install the software, for example c:\ARG.
-2.	In a command prompt, navigate to the recently established folder: c:\ARG.
-3.	Create a virtual environment by running the command: PY -m venv .venv.
-4.	Activate the virtual environment with this command: .\.venv\Scripts\activate.
-5.	Finally, install ARG from the PYPI environment with this command: pip install com.castsoftware.uc.arg.
+## ARG Installation and Upgrade Script
 
-### Upgrade Process
-1.	In a command prompt, navigate to the folder created during installation: c:\ARG.
-2.	Activate the virtual environment with this command: .\.venv\Scripts\activate.
-3.	Finally, install ARG from the PYPI environment with this command: pip install com.castsoftware.uc.arg==\<full-version-id> --upgrade
+This repository contains a batch script, `install.bat`, designed for the seamless installation and upgrade of the ARG software in a Windows environment.
+
+### **For Installation**
+
+1. Download or clone this repository onto your machine.
+2. Open a Command Prompt with elevated privileges (Run as Administrator).
+3. Navigate to the directory where `install.bat` is located.
+4. Run the script with: `install.bat`
+
+The script will:
+- Check for administrative permissions.
+- Install Python, if not already present on the machine.
+
+During the installation, you will be prompted to insert the path where you want the installation, e.g., C:\ARG. 
+If the path doesn't exist, the script will automatically create it.
+
+### **For Upgrades**
+To update an existing installation:
+
+1. Open a Command Prompt with administrative rights.
+2. Navigate to the directory where `install.bat` is present.
+3. Run the script with the upgrade argument, followed by the version you wish to upgrade to. For example: `install.bat upgrade <version>`.
