@@ -1,8 +1,8 @@
-## ARG Installation and Upgrade Script
+# ARG Installation and Upgrade Script
 
 This repository contains a batch script, `install.bat`, designed for the seamless installation and upgrade of the ARG software in a Windows environment.
 
-### **For Installation**
+## **For Installation**
 
 1. Download or clone this repository onto your machine.
 2. Open a Command Prompt with elevated privileges (Run as Administrator).
@@ -16,7 +16,7 @@ The script will:
 During the installation, you will be prompted to insert the path where you want the installation, e.g., C:\ARG. 
 If the path doesn't exist, the script will automatically create it.
 
-### **For Upgrades**
+## **For Upgrades**
 To update an existing installation:
 
 1. Open a Command Prompt with administrative rights.
