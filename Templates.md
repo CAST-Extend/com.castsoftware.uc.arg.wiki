@@ -1,3 +1,0 @@
-# Template Generation
-## Tags
-## Tables
