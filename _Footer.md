@@ -1,7 +1,34 @@
 # Release Notes
-## Version 1.5.7 - December 28, 2022
-- Changed to enable inclusion into OneClick
-- Automated Green Impact slide
+## Version 1.6.7 - November 29, 2023
+- Rework Highlight benchmark page to be more user intuitive 
+- Highlight tiles
+  - Add best, worst, industry average to all Highlight tiles
+  - Number formatting changes 
+
+## Version 1.6.1 - November 6, 2023
+- Add internal table for calculated text replacement (will be moved to external json file)
+- Highlight Summary page bug fixes
+- Highlight Green Impact page bug fixes
+
+## Version 1.6.0 - November 1, 2023
+- Add Highlight benchmark pages
+- If PPT file is locked when saving, prompt the user to retry or quit
+
+## Version 1.5.7 - August 31, 2023
+- Add Green Impact page
+- Correct Value exception error when no OSS and License issues found
+
+## Version 1.5.5 - June 15, 2023
+- Show proper technology on AppMarq Slide 
+- Correct Value exception error when sizing application
+
+## Version 1.5.2 - February 14, 2023
+- Converted to run as a python module 
+  - Enable ARG to be run from under OneClick
+- Add OSS effort and violations to fix now totals
+
+## Version 1.5.0 - January 26, 2023
+- Move common code to python.common package
 
 ## Version 1.4.6 - October 4, 2022
 - Updates for new overview Slide
