@@ -1,4 +1,11 @@
 # Release Notes
+## Version 1.6.8 - December 8, 2023
+- Add ARG to CAST-Extend
+  - Add installation script
+  - Update readme file
+  - Update GitHub Wiki
+- Include Highlight Only and AIP and Highlight templates in extend package
+  
 ## Version 1.6.7 - November 29, 2023
 - Rework Highlight benchmark page to be more user intuitive 
 - Highlight tiles
