@@ -1,4 +1,9 @@
 # Release Notes
+## Version 1.6.9 - December 28, 2023
+- Enable ARG to be used with the Integrated Dashboard.
+- Correct Action priority count.
+- Improved error trapping 
+
 ## Version 1.6.8 - December 8, 2023
 - Add ARG to CAST-Extend
   - Add installation script
