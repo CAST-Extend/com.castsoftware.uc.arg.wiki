@@ -1,4 +1,27 @@
 # Release Notes
+## Version 1.7.3 - April 26, 2024
+- Highlight only assessment deck upgrade
+  - Summary Page for both portfolio and application level
+  - Cloud Ready Page
+- Enable text replacement by selection name
+
+## Version 1.7.2 - March 15, 2024
+- MRI assessment deck upgrade
+  - Application Sizing
+  - Strength and Improvement
+  - Technology Detail
+
+## Version 1.7.1 - February 13, 2024
+- Bug fixes
+
+## Version 1.7.0 - February 13, 2024
+- Add spillover
+- Add new pages
+  - Highlight Cloud Ready 
+  - MRI Overview
+- Expand action plan warning when effort not found
+- Enhance error trapping
+
 ## Version 1.6.9 - December 28, 2023
 - Enable ARG to be used with the Integrated Dashboard.
 - Correct Action priority count.
