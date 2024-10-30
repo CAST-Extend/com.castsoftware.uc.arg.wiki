@@ -1,4 +1,9 @@
 # Release Notes
+## Version 1.7.5 - October 30, 2024
+- Custom tags using Json file 
+- Enable table rollover to next page
+- General bug fixes
+
 ## Version 1.7.3 - April 26, 2024
 - Highlight only assessment deck upgrade
   - Summary Page for both portfolio and application level
