@@ -1,4 +1,7 @@
 # Release Notes
+## Version 1.7.6 - January 7, 2025
+- Corrections made to installation
+
 ## Version 1.7.5 - October 30, 2024
 - Custom tags using Json file 
 - Enable table rollover to next page
