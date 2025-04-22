@@ -1,4 +1,7 @@
 # Release Notes
+## Version 1.7.7 - April 22, 2025
+- removed downloading feature of com.castsoftware.uc.arg and com.castsoftware.uc.python.common packages from PyPi instead of that these packages are stored in .nupkg file and available under src folder.
+
 ## Version 1.7.6 - January 7, 2025
 - Corrections made to installation
 - Added AWS and Microsoft templates
