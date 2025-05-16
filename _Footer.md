@@ -1,7 +1,19 @@
 # Release Notes
+## Version 1.7.8 - May 16, 2025
+- Sort violations highest to lowest for each action plan.
+- Cloud native slide: add percentage sign for Cloud Maturity, Cloud Scan, Boosters and Blockers.
+- Automate the health factors within the title (last 2 or lowest if below 3).
+- Technical Overview and Key takeaways:
+	- Table technology distribution: check the Fix Now counts.
+	- Table bottom left: automate the health factor within the title (related to the rule in the first row) (slide #9).
+- Last line background color (slides 10, 11, 12).
+- Fix total violation count in ISO table.
+- Open-Source Software (OSS) IP Risk Assessment  (slide #14) :- for the Licenses table, the latest character is trimmed within the last column ("Top 5 latest components").
+- Automate the wording about the commented out code lines  (slide #11) :- ("good" if below 1%, "quite significant" if between 1 and 2, "significant" if above 2).
+
 ## Version 1.7.7 - April 22, 2025
-- removed downloading feature of com.castsoftware.uc.arg and com.castsoftware.uc.python.common packages from PyPi instead of that these packages are stored in .nupkg file and available under src folder.
-- some other bug fixes.
+- Removed downloading feature of com.castsoftware.uc.arg and com.castsoftware.uc.python.common packages from PyPi instead of that these packages are stored in .nupkg file and available under src folder.
+- Some other bug fixes.
 
 ## Version 1.7.6 - January 7, 2025
 - Corrections made to installation
