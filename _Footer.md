@@ -1,4 +1,11 @@
 # Release Notes
+
+## Version 1.7.9 - June 13, 2025
+- Remediation & Grade Improvement (slide #13) - automate the 4 examples with rules name: top 1 for "Immediate Plan" and "Near-Term Plan", top 2 for "Mid-Term Plan".
+- First tab: replace the last column header: "comment" by "Priority" (action plan sheet).
+- Second tab: remove the last column "RuleId" (action plan sheet).
+- Remove the last column: "Files" (Cloud Maturity sheet).
+
 ## Version 1.7.8 - May 16, 2025
 - Sort violations highest to lowest for each action plan.
 - Cloud native slide: add percentage sign for Cloud Maturity, Cloud Scan, Boosters and Blockers.
