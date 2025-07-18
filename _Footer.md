@@ -1,5 +1,15 @@
 # Release Notes
 
+## Version 1.7.10 - July 18, 2025
+- In Executive Summary Tiles are not getting populated is fixed.
+- In Overview Slide Tiles are not getting populated is fixed.
+- Cloud Native Compliance Assessment [PaaS]: added % sign for Cloud Maturity, Cloud Scan, Boosters and Blockers.
+- In green Impact slide Scores are coming.
+- Cloud Maturity sheet: - Effort is in float values
+- Cloud Maturity sheet: - Sort NB Roadblocks from “Largest to Smallest”.
+- GreenIT-Sheet:- Effort should is in float values
+- working as desired for multiple applications.
+
 ## Version 1.7.9 - June 13, 2025
 - Remediation & Grade Improvement (slide #13) - automate the 4 examples with rules name: top 1 for "Immediate Plan" and "Near-Term Plan", top 2 for "Mid-Term Plan".
 - First tab: replace the last column header: "comment" by "Priority" (action plan sheet).
