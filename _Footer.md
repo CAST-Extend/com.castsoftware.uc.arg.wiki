@@ -1,5 +1,8 @@
 # Release Notes
 
+## Version 1.7.11 - October 07, 2025
+- Delta Report: Introduced functionality to compare two snapshots and highlight variations between scans, enabling users to easily identify changes and trends over time.
+
 ## Version 1.7.10 - July 18, 2025
 - In Executive Summary Tiles are not getting populated is fixed.
 - In Overview Slide Tiles are not getting populated is fixed.
