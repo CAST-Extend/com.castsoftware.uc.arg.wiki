@@ -1,5 +1,15 @@
 # Release Notes
 ## Version 1.7.12 - December 08, 2025
+1. Enhanced Delta Report Functionality
+The delta report now compares data between two snapshots, providing a clear view of changes.
+It accurately highlights what has increased, decreased, or remained unchanged compared to the previous snapshot.
+2. Imaging Placeholders Delta Implemented
+Delta calculations are now applied to all imaging placeholders, enabling better tracking of changes over time.
+3. Improved Delta Representation
+Current snapshot values are displayed alongside the difference from the previous snapshot in brackets.
+Symbols indicate whether the metric has increased (+) or decreased (−), making trends easier to interpret.
+4. Overall Health Factors Added
+Added aggregated health metrics for various components to provide a holistic view of system performance.
 
 ## Version 1.7.11 - October 07, 2025
 - Delta Report: Introduced functionality to compare two snapshots and highlight variations between scans, enabling users to easily identify changes and trends over time.
