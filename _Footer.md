@@ -1,4 +1,5 @@
 # Release Notes
+## Version 1.7.12 - December 08, 2025
 
 ## Version 1.7.11 - October 07, 2025
 - Delta Report: Introduced functionality to compare two snapshots and highlight variations between scans, enabling users to easily identify changes and trends over time.
