@@ -1,4 +1,11 @@
 # Release Notes
+## Version 1.7.13 – December 26, 2025
+
+1. Updated the installation process to be more reliable.
+2. Installation will no longer fail if Python is already installed on the system.
+3. If Python is present, the installer will install only the required packages.
+4. If Python is not present, the installer will install a secondary Python runtime automatically.
+
 ## Version 1.7.12 - December 08, 2025
 1. Enhanced Delta Report Functionality
 * The delta report now compares data between two snapshots, providing a clear view of changes.
