@@ -1,4 +1,11 @@
 # Release Notes
+
+## Version 1.7.14 – March 16, 2026
+
+1. HL delta implementation.
+2. HL template is now flexible to run for multiple applications.
+3. Issue with running HL for multiple applications has been fixed.
+
 ## Version 1.7.13 – December 26, 2025
 
 1. Updated the installation process to be more reliable.
