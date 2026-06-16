@@ -1,7 +1,7 @@
 # Release Notes
 
 ## Version 1.17.15 – June 16, 2026
-Fixes & Enhancements
+**Fixes & Enhancements**
 1. Fixed the issue with multiple HL applications running simultaneously.
    * Added a new template for HL.
    * Fixed the LOC issue.
