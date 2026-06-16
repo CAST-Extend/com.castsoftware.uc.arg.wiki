@@ -1,5 +1,13 @@
 # Release Notes
 
+## Version 1.17.15 – June 16, 2026
+Fixes & Enhancements
+1. Fixed the issue with multiple HL applications running simultaneously.
+   * Added a new template for HL.
+   * Fixed the LOC issue.
+2. DELTA Configuration
+   * If you have only multiple screenshots, set delta to true in the configuration file.
+
 ## Version 1.7.14 – March 16, 2026
 
 1. HL delta implementation.
