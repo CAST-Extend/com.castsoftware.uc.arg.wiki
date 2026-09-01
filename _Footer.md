@@ -1,7 +1,7 @@
 # Release Notes
 
 ## Version 1.17.16 – Sep 1, 2026
-**Fixes & Enhancements
+**Fixes & Enhancements**
 1. Added support for running multiple applications for the full Imaging template.
 2. Added a new template that supports both CAST Highlight (HL) and CAST Imaging.
 
