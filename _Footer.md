@@ -1,4 +1,7 @@
 # Release Notes
+## Version 1.17.17 – Sep 22, 2026
+**Fixes & Enhancements**
+* Developed SAML support for the Highlight instance. Users can now authenticate using a token instead of a password.
 
 ## Version 1.17.16 – Sep 1, 2026
 **Fixes & Enhancements**
