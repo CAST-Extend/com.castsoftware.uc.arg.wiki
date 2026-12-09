@@ -1,4 +1,9 @@
 # Release Notes
+## Version 1.7.18 – 07/12/2026
+**Fixes & Enhancements**
+* Updated HL authentication to use a token instead of a username and password, as username/password authentication has been officially deprecated.
+* Fixed the ISO 5055 violations ratio calculation related to application maintainability.
+
 ## Version 1.17.17 – Sep 22, 2026
 **Fixes & Enhancements**
 * Developed SAML support for the Highlight instance. Users can now authenticate using a token instead of a password.
